@@ -2,7 +2,7 @@
   "title": "오버워치 2 패치 노트 - 2026년 8월 21일",
   "hash": "9128f551e9a94340b9829fcfd9477a466db5057866fec6953ee5e82fa3db7180",
   "source_url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/live/2026/08/",
-  "updated_at_utc": "2026-12-11T17:03:53.313648+00:00",
+  "updated_at_utc": "2026-12-12T08:42:55.867609+00:00",
   "parser": "monthly_all_patch_v1",
   "version": 8,
   "patches": {
@@ -1965,7 +1965,7 @@
       ],
       "summary_card_version": 8,
       "first_seen_utc": "2026-12-09T05:09:16.610179+00:00",
-      "last_seen_utc": "2026-12-11T17:03:53.309370+00:00",
+      "last_seen_utc": "2026-12-12T08:42:55.863300+00:00",
       "text_format_version": 2,
       "sent_at_utc": "2026-12-09T05:09:33.177618+00:00",
       "last_edited_at_utc": "2026-12-09T18:56:46.201155+00:00",
