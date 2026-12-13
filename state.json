@@ -2,7 +2,7 @@
   "title": "오버워치 2 패치 노트 - 2026년 8월 21일",
   "hash": "9128f551e9a94340b9829fcfd9477a466db5057866fec6953ee5e82fa3db7180",
   "source_url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/live/2026/08/",
-  "updated_at_utc": "2026-12-13T00:36:00.265346+00:00",
+  "updated_at_utc": "2026-12-13T13:52:05.893582+00:00",
   "parser": "monthly_all_patch_v1",
   "version": 8,
   "patches": {
@@ -2874,6 +2874,45 @@
             "1580297811138711773"
           ]
         }
+      ]
+    },
+    "2026-12-12#01": {
+      "patch_id": "2026-12-12#01",
+      "date_key": "2026-12-12",
+      "same_day_index": 1,
+      "title": "오버워치 패치 노트 – : 2026년 12월 12일",
+      "body_hash": "c5f21abbf56c47ff6bab3ae39a46d4757e5d27f4ff46e1925eb33c3f5429de70",
+      "image_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "image_count": 0,
+      "signature_text": "버그 수정 업데이트 | 버그 수정 업데이트입니다 <n>월 <n>일 패치의 리플레이 코드는 계속 이용할 수 있습니다 | 버그 수정 | 일부 상황에서 도미나와 시그마가 허드슨의 주먹다짐에 의도한 것보다 많은 피해를 받던 문제를 수정했습니다 | 벽 근처에서 주먹다짐을 사용하면 기술이 갑자기 종료되던 문제를 수정했습니다 | 방어 강화를 사용 중인 오리사에게도 주먹다짐의 이동 속도 감소 효과가 적용되던 문제를 수정했습니다",
+      "source_identity": "3bf5144724ca8e29603acc16563187a95ce3dfaa2434377577af9a5f119c7c55",
+      "source_url": "https://overwatch.nexon.com/news/patchnotes/885/patch-2026-12-17",
+      "source_name": "nexon",
+      "first_seen_source": "nexon",
+      "status": "sent",
+      "discord_message_ids": [
+        "1581670038413516902"
+      ],
+      "summary_message_ids": [
+        "1581670044444921979"
+      ],
+      "summary_card_version": 8,
+      "first_seen_utc": "2026-12-13T13:52:03.050156+00:00",
+      "last_seen_utc": "2026-12-13T13:52:04.377973+00:00",
+      "text_format_version": 2,
+      "sent_at_utc": "2026-12-13T13:52:04.377991+00:00",
+      "last_edited_at_utc": "2026-12-13T13:52:04.377994+00:00",
+      "sent_source": "nexon",
+      "summary_body_hash": "c5f21abbf56c47ff6bab3ae39a46d4757e5d27f4ff46e1925eb33c3f5429de70",
+      "summary_empty": false,
+      "language_reason": "한국어 본문으로 판별",
+      "summary_source_lines": [
+        "## 버그 수정 업데이트",
+        "버그 수정 업데이트입니다. 12월 8일 패치의 리플레이 코드는 계속 이용할 수 있습니다.",
+        "## 버그 수정",
+        "- 일부 상황에서 도미나와 시그마가 허드슨의 주먹다짐에 의도한 것보다 많은 피해를 받던 문제를 수정했습니다.",
+        "- 벽 근처에서 주먹다짐을 사용하면 기술이 갑자기 종료되던 문제를 수정했습니다.",
+        "- 방어 강화를 사용 중인 오리사에게도 주먹다짐의 이동 속도 감소 효과가 적용되던 문제를 수정했습니다."
       ]
     }
   }
